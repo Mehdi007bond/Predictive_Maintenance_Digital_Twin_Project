@@ -13,10 +13,10 @@ import { Machine, MaintenanceStatus } from './types';
 
 const StatusIndicator: React.FC<{ status: MaintenanceStatus }> = ({ status }) => {
   const statusConfig = {
-    [MaintenanceStatus.IDLE]: { color: 'gray-500', text: 'Idle' },
-    [MaintenanceStatus.HEALTHY]: { color: 'green-500', text: 'Healthy' },
-    [MaintenanceStatus.WARNING]: { color: 'yellow-500', text: 'Warning' },
-    [MaintenanceStatus.FAILURE_IMMINENT]: { color: 'red-500', text: 'Failure Imminent' },
+    [MaintenanceStatus.IDLE]: { color: 'bg-gray-500', textColor: 'text-gray-500', text: 'Idle' },
+    [MaintenanceStatus.HEALTHY]: { color: 'bg-green-500', textColor: 'text-green-500', text: 'Healthy' },
+    [MaintenanceStatus.WARNING]: { color: 'bg-yellow-500', textColor: 'text-yellow-500', text: 'Warning' },
+    [MaintenanceStatus.FAILURE_IMMINENT]: { color: 'bg-red-500', textColor: 'text-red-500', text: 'Failure Imminent' },
   };
   const config = statusConfig[status];
 
@@ -24,8 +24,8 @@ const StatusIndicator: React.FC<{ status: MaintenanceStatus }> = ({ status }) =>
     <div className="p-4 bg-gray-800 rounded-xl border border-gray-700">
       <h3 className="text-lg font-semibold mb-2 text-gray-200">Selected Machine Status</h3>
       <div className="flex items-center gap-3">
-        <span className={`h-4 w-4 rounded-full bg-${config.color} animate-pulse`}></span>
-        <span className={`text-lg font-bold text-${config.color}`}>{config.text}</span>
+        <span className={`h-4 w-4 rounded-full ${config.color} animate-pulse`}></span>
+        <span className={`text-lg font-bold ${config.textColor}`}>{config.text}</span>
       </div>
     </div>
   );
