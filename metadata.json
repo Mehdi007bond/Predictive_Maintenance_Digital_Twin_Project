@@ -1,0 +1,5 @@
+{
+  "name": "Predictive Maintenance Digital Twin",
+  "description": "An interface for a predictive maintenance model using a simulated LSTM to process raw data, predict failures, and visualize results on a real-time digital twin. It leverages Gemini to provide maintenance recommendations.",
+  "requestFramePermissions": []
+}
