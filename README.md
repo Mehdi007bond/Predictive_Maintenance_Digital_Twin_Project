@@ -1,6 +1,8 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://typingsvg.vercel.app/api/svg?font=monospace&size=30&width=800&height=80&center=true&vCenter=true&lines=Industrial+IoT+Digital+Twin;for+Predictive+Maintenance" alt="Typing SVG" /></a>
+  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Pro Coder GIF" />
 </p>
+
+# Industrial IoT Digital Twin for Predictive Maintenance
 
 [![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
