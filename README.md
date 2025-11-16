@@ -1,9 +1,9 @@
 <p align="center">
 
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXpicjFta2FjbTRyd2F3eXR4aXE3M2Zxbnh1c3o5dXJjYXQ2b3hhciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gptIDT8E5oT5Hki81N/200.gif" alt="Industrial IoT GIF" width="48%" />
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXpicjFta2FjbTRyd2F3eXR4aXE3M2Zxbnh1c3o5dXJjYXQ2b3hhciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/j6NaTTkaqWS6RoV3qt/200.gif" alt="Cloud IoT GIF" width="48%" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXpicjFta2FjbTRyd2F3eXR4aXE3M2Zxbnh1c3o5dXJjYXQ2b3hhciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gptIDT8E5oT5Hki81N/200.gif" alt="Industrial IoT GIF" width="30%" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXpicjFta2FjbTRyd2F3eXR4aXE3M2Zxbnh1c3o5dXJjYXQ2b3hhciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/j6NaTTkaqWS6RoV3qt/200.gif" alt="Cloud IoT GIF" width="30%" />
 
-  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Pro Coder GIF" width="48%" />
+  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Pro Coder GIF" width="30%" />
 
 </p>
 
