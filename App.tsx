@@ -9,6 +9,7 @@ import FactoryFloor3D from './components/FactoryFloor3D';
 import TechnicalOverview from './components/TechnicalOverview';
 import DataProcessingOverview from './components/DataProcessingOverview';
 import AllMachinesMonitor from './components/AllMachinesMonitor';
+import ProductionMetrics from './components/ProductionMetrics';
 import { Machine, MaintenanceStatus } from './types';
 
 const StatusIndicator: React.FC<{ status: MaintenanceStatus }> = ({ status }) => {
@@ -120,6 +121,9 @@ const App: React.FC = () => {
              <div className="h-[40vh] lg:h-[450px] bg-gray-800 p-4 pt-8 rounded-xl shadow-2xl border border-gray-700">
                 <h2 className="text-xl font-semibold mb-4 px-4 -mt-2">Vibration Analysis (Machine {selectedMachine.id})</h2>
                 <DigitalTwinChart data={chartData} />
+             </div>
+             <div className="bg-gray-800 p-4 rounded-xl shadow-2xl border border-gray-700">
+                <ProductionMetrics isRunning={isRunning} />
              </div>
           </div>
 
