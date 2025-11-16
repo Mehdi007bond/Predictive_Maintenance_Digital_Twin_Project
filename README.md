@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Pro Coder GIF" />
+  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Pro Coder GIF" width="48%" />
+  <img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" alt="Robot Arm GIF" width="48%" />
 </p>
 
 # Industrial IoT Digital Twin for Predictive Maintenance
@@ -43,7 +44,7 @@ This project is a sophisticated digital twin dashboard for an industrial IoT set
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/google/generative-ai-docs/tree/main/apps/predictive-maintenance-digital-twin
+    git clone https://github.com/Mehdi007bond/Predictive_Maintenance_Digital_Twin_Project.git
     cd predictive-maintenance-digital-twin
     ```
 2.  Install dependencies:
